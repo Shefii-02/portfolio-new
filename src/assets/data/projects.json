@@ -1,0 +1,145 @@
+[
+  {
+    "id": "1",
+    "title": "TeamIT — SaaS Project Management",
+    "category": "saas",
+    "description": "Lead developer of a SaaS platform for managing teams, projects, expenses, costs and employee work hours, with company and administration modules plus project reporting and productivity monitoring.",
+    "tags": [
+      "Laravel",
+      "Alpine.js",
+      "Bootstrap",
+      "MySQL",
+      "Firebase"
+    ],
+    "color": "#0f1b2d",
+    "accentColor": "#4fc3f7",
+    "featured": true,
+    "client": "TeamIT",
+    "year": "2024"
+  },
+  {
+    "id": "2",
+    "title": "LeadgenPro — Lead Management & CRM",
+    "category": "crm",
+    "description": "Administration and vendor workflows for website and lead management, with integrated calling and SMS functionality.",
+    "tags": [
+      "Laravel",
+      "Alpine.js",
+      "Bootstrap",
+      "MySQL",
+      "Firebase"
+    ],
+    "color": "#1a1030",
+    "accentColor": "#b388ff",
+    "featured": true,
+    "client": "LeadgenPro",
+    "year": "2024"
+  },
+  {
+    "id": "3",
+    "title": "Take it N go — Food Delivery & Multi-Vendor",
+    "category": "ecommerce",
+    "description": "Multi-vendor food delivery solution covering administration, vendor, POS, reporting, inventory, HR and payroll modules.",
+    "tags": [
+      "Laravel",
+      "Vue.js",
+      "Bootstrap",
+      "MySQL",
+      "Firebase"
+    ],
+    "color": "#2a1208",
+    "accentColor": "#ff9a4d",
+    "featured": true,
+    "client": "Take it N go",
+    "year": "2023"
+  },
+  {
+    "id": "4",
+    "title": "Perfect Wedding Day — Wedding Planning",
+    "category": "booking",
+    "description": "Vendor and customer modules for service selection, event scheduling, food, decoration and guest management. Supporting developer.",
+    "tags": [
+      "Laravel",
+      "Vue.js",
+      "Bootstrap",
+      "MySQL",
+      "Firebase"
+    ],
+    "color": "#2a1020",
+    "accentColor": "#f48fb1",
+    "featured": false,
+    "client": "Perfect Wedding Day",
+    "year": "2023"
+  },
+  {
+    "id": "5",
+    "title": "Bookly — Booking Platform",
+    "category": "booking",
+    "description": "Booking, property and service management workflows for administrators, users and multiple vendors. Supporting developer.",
+    "tags": [
+      "Laravel",
+      "Vue.js",
+      "Bootstrap",
+      "MySQL",
+      "Firebase"
+    ],
+    "color": "#0d2420",
+    "accentColor": "#4db6ac",
+    "featured": false,
+    "client": "Bookly",
+    "year": "2023"
+  },
+  {
+    "id": "6",
+    "title": "New Door Ventures — Real Estate",
+    "category": "realestate",
+    "description": "Property management and buyer lead-generation functionality for a real estate platform.",
+    "tags": [
+      "Laravel",
+      "Vue.js",
+      "Bootstrap",
+      "MySQL",
+      "Firebase"
+    ],
+    "color": "#1c1c10",
+    "accentColor": "#e8c96a",
+    "featured": true,
+    "client": "New Door Ventures",
+    "year": "2022"
+  },
+  {
+    "id": "7",
+    "title": "Biz Flip — E-commerce / Property",
+    "category": "ecommerce",
+    "description": "Application modules and administration workflows for the platform, built with Laravel, React.js, Tailwind CSS, MySQL and Firebase.",
+    "tags": [
+      "Laravel",
+      "React.js",
+      "Tailwind CSS",
+      "MySQL",
+      "Firebase"
+    ],
+    "color": "#101828",
+    "accentColor": "#64b5f6",
+    "featured": false,
+    "client": "Biz Flip",
+    "year": "2022"
+  },
+  {
+    "id": "8",
+    "title": "My Sweetie Pie — E-commerce",
+    "category": "ecommerce",
+    "description": "Customer-facing product browsing and purchasing features, along with administration modules for e-commerce operations.",
+    "tags": [
+      "Laravel",
+      "JavaScript",
+      "Bootstrap",
+      "MySQL"
+    ],
+    "color": "#2a1018",
+    "accentColor": "#ff8a80",
+    "featured": false,
+    "client": "My Sweetie Pie",
+    "year": "2021"
+  }
+]
